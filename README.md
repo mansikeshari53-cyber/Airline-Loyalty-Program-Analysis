@@ -27,16 +27,16 @@ Airlines rely heavily on loyalty programs to drive repeat bookings and stabilize
 ## 📊 Power BI Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](Images/page1-overview.png)
+![Executive Overview](Airline_Loyalty_Program_Analysis/Images/page1-overview.png)
 
 ### 2. Customer Demographics & Tier Performance
-![Tier Performance](Images/Customers_page2-details.png)
+![Tier Performance](Airline_Loyalty_Program_Analysis/Images/Customers_page2-details.png)
 
 ### 3. Points & Redemption Analysis
-![Points and Redemption](Images/Points_and_Redemption_Page3.png)
+![Points and Redemption](Airline_Loyalty_Program_Analysis/Images/Points_and_Redemption_Page3.png)
 
 ### 4. Retention & Growth Trends
-![Retention and Growth](Images/Retention_Growth_Page4.png)
+![Retention and Growth](Airline_Loyalty_Program_Analysis/Images/Retention_Growth_Page4.png)
 
 
 ## 💡 Key Insights & Business Recommendations
